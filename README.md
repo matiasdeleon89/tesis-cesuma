@@ -126,5 +126,5 @@ uv.lock               versiones exactas del entorno
 
 De León Scarone, M. (2026). *Evaluación comparativa de modelos para predecir reclamos de
 limpieza en Montevideo: código fuente y cuadernos de análisis* (Versión 1.0.0) [Software].
-GitHub. https://github.com/matiasdeleon89/tesis-cesuma=======
+GitHub. https://github.com/matiasdeleon89/tesis-cesuma
 
