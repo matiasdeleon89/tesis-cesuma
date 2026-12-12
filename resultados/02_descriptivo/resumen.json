@@ -1,0 +1,13 @@
+{
+ "solicitudes_validas": 2769635,
+ "circuitos_con_solicitudes": 175,
+ "media_diaria_total": 1936.8076923076924,
+ "dia_mayor_indice": "Lunes",
+ "dia_menor_indice": "Sábado",
+ "proporcion_ceros_panel": 0.046153846153846156,
+ "media_panel": 13.620765550239234,
+ "varianza_panel": 248.27379826412246,
+ "circuitos_sobredispersos": 95,
+ "mediana_razon_var_media": 9.871156381028074,
+ "top10_pct_circuitos_concentra": 0.2600696481666357
+}

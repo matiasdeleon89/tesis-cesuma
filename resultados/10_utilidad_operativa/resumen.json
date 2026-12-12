@@ -1,0 +1,42 @@
+{
+ "mejor": "gb",
+ "k": {
+  "10 %": 10,
+  "20 %": 19,
+  "30 %": 29
+ },
+ "cobertura_media": {
+  "10 %": {
+   "Baseline estacional": 21.278,
+   "Regresión de conteo": 23.824,
+   "Gradient boosting": 23.766,
+   "Criterio histórico (promedio 2023-2025)": 21.196,
+   "Oráculo (demanda observada)": 30.135,
+   "Random forest": 23.773,
+   "azar (k/N)": 10.526
+  },
+  "20 %": {
+   "Baseline estacional": 36.071,
+   "Regresión de conteo": 38.896,
+   "Gradient boosting": 38.91,
+   "Criterio histórico (promedio 2023-2025)": 35.6,
+   "Oráculo (demanda observada)": 46.692,
+   "Random forest": 38.809,
+   "azar (k/N)": 20.0
+  },
+  "30 %": {
+   "Baseline estacional": 49.33,
+   "Regresión de conteo": 52.485,
+   "Gradient boosting": 52.451,
+   "Criterio histórico (promedio 2023-2025)": 49.032,
+   "Oráculo (demanda observada)": 60.761,
+   "Random forest": 52.524,
+   "azar (k/N)": 30.526
+  }
+ },
+ "brecha_capturada": {
+  "10 %": 28.747,
+  "20 %": 29.846,
+  "30 %": 29.15
+ }
+}

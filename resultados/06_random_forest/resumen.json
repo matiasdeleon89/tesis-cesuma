@@ -1,0 +1,19 @@
+{
+ "hiperparametros": {
+  "n_estimators": 600,
+  "max_features": 0.66,
+  "min_samples_leaf": 20
+ },
+ "valid": {
+  "MAE": 6.953032114750287,
+  "RMSE": 11.416679891521804,
+  "media_obs": 14.09718817591925,
+  "media_pred": 13.921414139886378
+ },
+ "test": {
+  "MAE": 7.220051190964737,
+  "RMSE": 12.121152274614643,
+  "media_obs": 15.732618972581154,
+  "media_pred": 15.419579240064357
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "metricas": {
+  "MAE": {
+   "Baseline estacional": 5.4311,
+   "Regresión de conteo": 1.8791,
+   "Random forest": 2.0628,
+   "Gradient boosting": 2.1811
+  },
+  "RMSE": {
+   "Baseline estacional": 7.8115,
+   "Regresión de conteo": 3.7813,
+   "Random forest": 3.9709,
+   "Gradient boosting": 3.8382
+  },
+  "media_pred": {
+   "Baseline estacional": 5.9479,
+   "Regresión de conteo": 2.8568,
+   "Random forest": 3.0419,
+   "Gradient boosting": 3.197
+  },
+  "media_obs": {
+   "Baseline estacional": 2.1369,
+   "Regresión de conteo": 2.1369,
+   "Random forest": 2.1369,
+   "Gradient boosting": 2.1369
+  }
+ },
+ "tramos": {
+  "Baseline estacional": {
+   "Antes": 4.4408,
+   "Desde el primer mes sin solicitudes": 6.0521
+  },
+  "Regresión de conteo": {
+   "Antes": 3.392,
+   "Desde el primer mes sin solicitudes": 0.9306
+  },
+  "Random forest": {
+   "Antes": 3.5294,
+   "Desde el primer mes sin solicitudes": 1.1432
+  },
+  "Gradient boosting": {
+   "Antes": 3.4445,
+   "Desde el primer mes sin solicitudes": 1.3889
+  },
+  "media_obs": {
+   "Antes": 5.5438,
+   "Desde el primer mes sin solicitudes": 0.0007
+  },
+  "observaciones": {
+   "Antes": 901.0,
+   "Desde el primer mes sin solicitudes": 1437.0
+  }
+ }
+}

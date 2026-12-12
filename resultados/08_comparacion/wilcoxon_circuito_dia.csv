@@ -1,0 +1,5 @@
+comparacion,n,W+,Z,p,r,p_Holm,significativa
+Random forest < Regresión de conteo,31730,263860038.0,7.448867,1.0,0.041817,1.0,False
+Random forest < Baseline estacional,31730,190190942.0,-37.701428,0.0,0.211652,0.0,True
+Gradient boosting < Regresión de conteo,31730,247987360.0,-2.279176,0.011328,0.012795,0.022657,True
+Gradient boosting < Baseline estacional,31730,183884905.0,-41.56627,0.0,0.233349,0.0,True

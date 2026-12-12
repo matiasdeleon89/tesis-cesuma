@@ -1,0 +1,17 @@
+{
+ "decision": "Se confirma parcialmente la hipótesis",
+ "mejor_modelo": "gb",
+ "mae_prueba": {
+  "baseline": 8.945146375545036,
+  "conteo": 7.090288340074013,
+  "rf": 7.220051190964737,
+  "gb": 7.03552642407167
+ },
+ "rmse_prueba": {
+  "baseline": 15.470662491069284,
+  "conteo": 11.767034159686249,
+  "rf": 12.121152274614643,
+  "gb": 11.789885812466663
+ },
+ "dm_todas_significativas": false
+}

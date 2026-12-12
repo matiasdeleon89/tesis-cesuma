@@ -1,0 +1,5 @@
+comparacion,T,dif_media,DM,p,rezagos_HAC,p_Holm,significativa
+Random forest < Regresión de conteo,334,0.129763,2.720344,0.996568,5,0.996568,False
+Random forest < Baseline estacional,334,-1.725095,-5.676198,0.0,5,0.0,True
+Gradient boosting < Regresión de conteo,334,-0.054762,-1.537353,0.062578,5,0.125156,False
+Gradient boosting < Baseline estacional,334,-1.90962,-5.976459,0.0,5,0.0,True

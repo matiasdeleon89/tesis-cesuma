@@ -1,0 +1,9 @@
+paso,excluidos,restantes,% del total publicado
+Registros publicados (2023-01-01 a 2026-12-07),0,4172663,0.0
+Fecha inválida o posterior al corte (30/11/2026),63178,4109485,1.5140930384265396
+Identificador duplicado en el mismo archivo,0,4109485,0.0
+Registro de inspección operativa (prefijo «Zona limpia»),1255865,2853620,30.097446163277503
+No clasificado como válido,55515,2798105,1.330445329517385
+"Sin circuito, código no válido o registro de prueba",28470,2769635,0.6822980911710339
+Circuito con actividad intermitente o recodificado,869333,1900302,20.83400936044919
+Circuito sin actividad continua en el período de prueba (análisis aparte),49921,1850381,1.1963822623585945

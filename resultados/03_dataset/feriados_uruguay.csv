@@ -1,0 +1,72 @@
+fecha,feriado_nombre,no_laborable
+2023-01-01,Año Nuevo,True
+2023-01-06,Día de los Niños,False
+2023-02-20,Carnaval,False
+2023-02-21,Carnaval,False
+2023-04-03,Semana de Turismo,False
+2023-04-04,Semana de Turismo,False
+2023-04-05,Semana de Turismo,False
+2023-04-06,Semana de Turismo,False
+2023-04-07,Semana de Turismo,False
+2023-04-17,Desembarco de los 33 Orientales,False
+2023-05-01,Día de los Trabajadores,True
+2023-05-22,Batalla de Las Piedras,False
+2023-06-19,Natalicio de Artigas,False
+2023-07-18,Jura de la Constitución,True
+2023-08-25,Declaratoria de la Independencia,True
+2023-10-16,Día de la Diversidad Cultural,False
+2023-11-02,Día de los Difuntos,False
+2023-12-25,Día de la Familia,True
+2024-01-01,Año Nuevo,True
+2024-01-06,Día de los Niños,False
+2024-02-12,Carnaval,False
+2024-02-13,Carnaval,False
+2024-03-25,Semana de Turismo,False
+2024-03-26,Semana de Turismo,False
+2024-03-27,Semana de Turismo,False
+2024-03-28,Semana de Turismo,False
+2024-03-29,Semana de Turismo,False
+2024-04-22,Desembarco de los 33 Orientales,False
+2024-05-01,Día de los Trabajadores,True
+2024-05-18,Batalla de Las Piedras,False
+2024-06-19,Natalicio de Artigas,False
+2024-07-18,Jura de la Constitución,True
+2024-08-25,Declaratoria de la Independencia,True
+2024-10-12,Día de la Diversidad Cultural,False
+2024-11-02,Día de los Difuntos,False
+2024-12-25,Día de la Familia,True
+2025-01-01,Año Nuevo,True
+2025-01-06,Día de los Niños,False
+2025-03-03,Carnaval,False
+2025-03-04,Carnaval,False
+2025-04-14,Semana de Turismo,False
+2025-04-15,Semana de Turismo,False
+2025-04-16,Semana de Turismo,False
+2025-04-17,Semana de Turismo,False
+2025-04-18,Semana de Turismo,False
+2025-04-19,Desembarco de los 33 Orientales,False
+2025-05-01,Día de los Trabajadores,True
+2025-05-18,Batalla de Las Piedras,False
+2025-06-19,Natalicio de Artigas,False
+2025-07-18,Jura de la Constitución,True
+2025-08-25,Declaratoria de la Independencia,True
+2025-10-12,Día de la Diversidad Cultural,False
+2025-11-02,Día de los Difuntos,False
+2025-12-25,Día de la Familia,True
+2026-01-01,Año Nuevo,True
+2026-01-06,Día de los Niños,False
+2026-02-16,Carnaval,False
+2026-02-17,Carnaval,False
+2026-03-30,Semana de Turismo,False
+2026-03-31,Semana de Turismo,False
+2026-04-01,Semana de Turismo,False
+2026-04-02,Semana de Turismo,False
+2026-04-03,Semana de Turismo,False
+2026-04-19,Desembarco de los 33 Orientales,False
+2026-05-01,Día de los Trabajadores,True
+2026-05-18,Batalla de Las Piedras,False
+2026-06-19,Natalicio de Artigas,False
+2026-07-18,Jura de la Constitución,True
+2026-08-25,Declaratoria de la Independencia,True
+2026-10-12,Día de la Diversidad Cultural,False
+2026-11-02,Día de los Difuntos,False

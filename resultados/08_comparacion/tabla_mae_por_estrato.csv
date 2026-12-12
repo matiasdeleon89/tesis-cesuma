@@ -1,0 +1,4 @@
+estrato,MAE_baseline,MAE_conteo,MAE_rf,MAE_gb,media_y,circuitos,media_hist_min,media_hist_max,red_conteo_vs_base_%,red_rf_vs_base_%,red_gb_vs_base_%
+Bajo,5.073,4.121,4.19,4.141,8.204,32.0,2.888,8.389,18.778,17.416,18.375
+Medio,8.371,6.535,6.675,6.485,14.601,31.0,8.65,14.546,21.93,20.259,22.527
+Alto,13.373,10.598,10.778,10.463,24.358,32.0,14.68,41.982,20.754,19.404,21.761

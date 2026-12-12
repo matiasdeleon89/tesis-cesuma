@@ -1,0 +1,20 @@
+{
+ "hiperparametros": {
+  "learning_rate": 0.03,
+  "max_leaf_nodes": 15,
+  "l2_regularization": 1.0,
+  "iteraciones": 223
+ },
+ "valid": {
+  "MAE": 6.848866638654554,
+  "RMSE": 11.256820844876247,
+  "media_obs": 14.09718817591925,
+  "media_pred": 13.903166753914672
+ },
+ "test": {
+  "MAE": 7.03552642407167,
+  "RMSE": 11.789885812466663,
+  "media_obs": 15.732618972581154,
+  "media_pred": 15.276627653905795
+ }
+}

@@ -1,0 +1,13 @@
+id:número identificador de reclamo
+municipio: municipio de Montevideo donde se realiza el reclamo
+circuito: idenificador del circuito de limpieza asociado
+fecha_de_reclamo: hora y fecha del reclamo
+estado: si se encuentra cerrado/abierto el reclamo
+repetido: si ese reclamo se considera que se repitió anteriormente (true/false)
+fecha_resuelto: hora y fecha de resulción del reclamo
+incidente: tipo de reclamo 
+direccion: dirección del reclamo
+latitud: latitud (WGS84)
+longitud: longitud (WGS84)
+tipo de reclamo: si es válido o inválido el reclamo
+geometry: geometría de punto con coordenadas

@@ -1,0 +1,5 @@
+,MAE_valid,RMSE_valid,MAE_prueba,RMSE_prueba,reduccion_MAE_%,reduccion_RMSE_%,reduccion_MAE_vs_conteo_%
+Baseline estacional,8.392,13.594,8.945,15.471,0.0,0.0,-26.161
+Regresión de conteo,6.947,11.43,7.09,11.767,20.736,23.94,0.0
+Random forest,6.953,11.417,7.22,12.121,19.285,21.651,-1.83
+Gradient boosting,6.849,11.257,7.036,11.79,21.348,23.792,0.772

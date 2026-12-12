@@ -1,0 +1,3 @@
+tramo,Baseline estacional,Regresión de conteo,Random forest,Gradient boosting,media_obs,observaciones
+Antes,4.441,3.392,3.529,3.445,5.544,901.0
+Desde el primer mes sin solicitudes,6.052,0.931,1.143,1.389,0.001,1437.0

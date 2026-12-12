@@ -1,0 +1,15 @@
+{
+ "mejor": "gb",
+ "spearman_perm_shap": 0.6727272727272726,
+ "spearman_rf_gb": 0.8545454545454544,
+ "top3_permutacion": [
+  "lag_1",
+  "media_7",
+  "dia_semana"
+ ],
+ "top3_shap": [
+  "media_7",
+  "lag_1",
+  "media_14"
+ ]
+}

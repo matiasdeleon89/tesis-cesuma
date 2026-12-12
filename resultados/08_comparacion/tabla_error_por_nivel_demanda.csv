@@ -1,0 +1,5 @@
+,MAE y<60,MAE y>=60,sesgo y>=60,prediccion_maxima,pares_y>=60
+Baseline estacional,7.496,61.589,-61.589,55.013,850
+Regresión de conteo,6.233,38.243,-36.615,134.3,850
+Random forest,6.247,42.586,-42.033,96.945,850
+Gradient boosting,6.099,41.047,-40.652,123.307,850

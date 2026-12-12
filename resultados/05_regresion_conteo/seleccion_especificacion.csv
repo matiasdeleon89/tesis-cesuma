@@ -1,0 +1,5 @@
+familia,especificacion,AIC,alfa_NB,MAE_valid,RMSE_valid,pred_max_valid
+Poisson,E1,685376.309,,7.75,13.52,397.222
+Poisson,E2,580714.951,,6.89,11.352,121.374
+Binomial negativa,E1,432068.569,0.449,10.54,64.388,8173.008
+Binomial negativa,E2,416417.328,0.331,6.947,11.43,128.734

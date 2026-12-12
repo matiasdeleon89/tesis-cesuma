@@ -1,0 +1,8 @@
+,10 %,20 %,30 %
+Baseline estacional,21.28,36.07,49.33
+Regresión de conteo,23.82,38.9,52.48
+Gradient boosting,23.77,38.91,52.45
+Criterio histórico (promedio 2023-2025),21.2,35.6,49.03
+Oráculo (demanda observada),30.13,46.69,60.76
+Random forest,23.77,38.81,52.52
+azar (k/N),10.53,20.0,30.53

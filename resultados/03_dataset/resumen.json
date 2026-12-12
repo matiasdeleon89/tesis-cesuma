@@ -1,0 +1,10 @@
+{
+ "circuitos": 95,
+ "observaciones": 133190,
+ "obs_train": 66785,
+ "obs_valid": 34675,
+ "obs_test": 31730,
+ "feriados": 71,
+ "prueba_fuga_A": "superada",
+ "prueba_fuga_B": "superada"
+}

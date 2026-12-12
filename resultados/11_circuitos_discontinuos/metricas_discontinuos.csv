@@ -1,0 +1,5 @@
+,MAE,RMSE,media_pred,media_obs
+Baseline estacional,5.431,7.812,5.948,2.137
+Regresión de conteo,1.879,3.781,2.857,2.137
+Random forest,2.063,3.971,3.042,2.137
+Gradient boosting,2.181,3.838,3.197,2.137
