@@ -26,4 +26,4 @@ El criterio de continuidad excluye a los municipios CH y casi todo B, porque sus
 - **CH:** CH1–CH9 (hasta 2023-06), luego CH01–CH13 (2023 a 2024-04), luego CH101–CH121 (desde 2023-11 o 2024-04).
 - **B:** CAP1–CAP12 (hasta 2024-09), luego B01–B07 (desde 2024-09). Solo B101 y B102 quedan incluidos.
 
-No hay una tabla oficial de equivalencias, así que no se pudieron empalmar las series. **Implicancia para la tesis:** los resultados describen a los municipios A, C, D, E, F y G (y dos circuitos de B), no a todo el departamento. Es la limitación que el tutor anticipó sobre «cambios en los circuitos durante el período».
+No hay una tabla oficial de equivalencias, así que no se pudieron empalmar las series. **Implicancia para la tesis:** los resultados describen a los municipios A, C, D, E, F y G (y dos circuitos de B), no a todo el departamento. Es una limitación derivada de los cambios en los circuitos durante el período.

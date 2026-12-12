@@ -24,7 +24,7 @@ Notebook: `notebooks/08_comparacion_estadistica.ipynb` · Prueba: 31.730 pares c
 | GB < Conteo | p_Holm = 0,023 ✓ | 0,013 | p_Holm = 0,053 ✗ (49/95) | p_Holm = 0,125 ✗ |
 | GB < Baseline | p < 0,001 ✓ | 0,233 | p < 0,001 ✓ (95/95) | p < 0,001 ✓ |
 
-- El MAE diario tiene autocorrelación de orden 1 alta (entre 0,67 y 0,79 según el modelo), lo que confirma la preocupación del tutor sobre la dependencia temporal de los errores. Por eso el resultado de Diebold-Mariano con varianza HAC es el más conservador.
+- El MAE diario tiene autocorrelación de orden 1 alta (entre 0,67 y 0,79 según el modelo), lo que confirma que los errores tienen dependencia temporal. Por eso el resultado de Diebold-Mariano con varianza HAC es el más conservador.
 
 ## Decisión sobre la hipótesis (regla del apartado 3.7)
 

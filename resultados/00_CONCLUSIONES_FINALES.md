@@ -24,7 +24,7 @@ Síntesis de los notebooks 01 a 11. El detalle de cada etapa está en `resultado
 
 1. **La información pesa más que el algoritmo.** El salto de precisión se obtiene al incorporar la demanda reciente del circuito, no al pasar de un GLM a árboles.
 2. **Hay una razón estructural para el empate.** La relación dominante es de persistencia, monótona y log-lineal, lo que favorece a la binomial negativa con predictores en logaritmo. Es coherente con Januschowski et al. (2022) y Makridakis et al. (2022): la ventaja del aprendizaje automático depende de los datos, y aquí son pocos predictores y muy informativos.
-3. **Menor error no es lo mismo que respaldo estadístico.** Es lo que pidió el tutor: la ventaja del gradient boosting solo aparece con la prueba más permisiva y no resiste la autocorrelación (Diebold-Mariano) ni el análisis por circuito.
+3. **Menor error no es lo mismo que respaldo estadístico.** La ventaja del gradient boosting solo aparece con la prueba más permisiva y no resiste la autocorrelación (Diebold-Mariano) ni el análisis por circuito.
 4. **Recomendación práctica:** para la Intendencia, una binomial negativa (transparente, con coeficientes interpretables y fácil de mantener) rinde lo mismo que un ensemble. Lo crítico es la tubería de datos: separar las inspecciones y mantener una codificación de circuitos estable.
 5. **Robustez ante cambios del servicio:** en los circuitos afectados por el retiro de contenedores, los modelos con historial reciente se adaptan; el baseline queda inutilizable.
 
@@ -39,7 +39,7 @@ Síntesis de los notebooks 01 a 11. El detalle de cada etapa está en `resultado
 ## Cambios respecto del capítulo 3 que conviene reflejar en el texto
 
 1. **Feriados:** se usaron feriados no laborables y laborables, incluidos Carnaval y Turismo (71 fechas), porque la librería solo devuelve por defecto los 5 no laborables.
-2. **Prueba complementaria:** se agregó Diebold-Mariano con varianza HAC sobre el MAE diario, para atender la observación del tutor sobre la dependencia temporal de los errores.
+2. **Prueba complementaria:** se agregó Diebold-Mariano con varianza HAC sobre el MAE diario, porque los errores diarios tienen dependencia temporal.
 3. **Especificación del conteo:** se eligió la binomial negativa con log(1 + x) en los predictores numéricos.
 4. **Período de prueba:** fecha de corte 30/11/2026, con prueba de enero a noviembre de 2026.
 5. **Fuente de los datos:** los archivos se descargaron el 8/12/2026 y la huella SHA-256 está en `resultados/01_depuracion/huellas_sha256.csv`.

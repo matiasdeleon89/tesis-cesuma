@@ -25,4 +25,4 @@ Notebook: `notebooks/07_gradient_boosting.ipynb`
 
 ## Conclusión
 
-El gradient boosting con pérdida de Poisson es el modelo de mejor desempeño y se usa en los objetivos 4 y 5. Su ventaja sobre la regresión binomial negativa es **estadísticamente frágil y sin relevancia práctica**: menos de una décima de solicitud por circuito y día. Es lo que advirtió el tutor: tener un error menor no es lo mismo que tener respaldo estadístico.
+El gradient boosting con pérdida de Poisson es el modelo de mejor desempeño y se usa en los objetivos 4 y 5. Su ventaja sobre la regresión binomial negativa es **estadísticamente frágil y sin relevancia práctica**: menos de una décima de solicitud por circuito y día. Tener un error menor no es lo mismo que tener respaldo estadístico.
