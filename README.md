@@ -66,7 +66,7 @@ El archivo de 2026 se actualiza periódicamente. Si se descarga después del 8/1
 no coincidir con la huella registrada y dar resultados algo distintos. El análisis usa los
 registros hasta el 30/11/2026.
 
-Licencia de los datos: Licencia de Datos Abiertos de Uruguay. Fuente: Intendencia de Montevideo.
+Licencia del código: MIT (ver `LICENSE`). Licencia de los datos: Licencia de Datos Abiertos de Uruguay. Fuente: Intendencia de Montevideo.
 Los resultados derivados son responsabilidad del autor y no representan una posición de la Intendencia.
 
 ## Orden de ejecución

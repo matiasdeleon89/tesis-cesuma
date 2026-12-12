@@ -16,7 +16,7 @@ Notebook: `notebooks/01_carga_depuracion.ipynb` · Datos descargados el 8/12/202
 | Circuito discontinuo en 2026 (análisis aparte) | 49.921 | 1.850.381 |
 
 - Quedan **95 circuitos** en la comparación principal, con el **66,8 %** de las solicitudes válidas ciudadanas. Otros 7 circuitos (A103, A104, A118, A119, D121, E116, G102) se analizan aparte.
-- Los **registros de inspección** («Zona limpia…») aparecen en 2025 y entre enero y noviembre de 2026 representan cerca del 60 % de lo publicado (1.075.660 de 1.801.238 registros). En 2025 hay 125.978 marcados como «VALIDO». Sin el filtro por prefijo, el modelo habría confundido la actividad del servicio con demanda ciudadana.
+- Los **registros de inspección** («Zona limpia…») aparecen en 2025 y entre enero y noviembre de 2026 representan cerca del 60 % de lo publicado (1.081.777 de 1.801.238 registros). En 2025 hay 125.978 marcados como «VALIDO». Sin el filtro por prefijo, el modelo habría confundido la actividad del servicio con demanda ciudadana.
 - Los 15 identificadores repetidos entre archivos no son duplicados: la numeración se reinicia en 2025.
 
 ## Hallazgo clave: recodificación de circuitos
